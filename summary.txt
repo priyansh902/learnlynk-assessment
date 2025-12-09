@@ -1,0 +1,4 @@
+# LearnLynk Assessment
+
+**Note:** All tables, relationships, and RLS policies were created in Supabase directly.  
+The included `schema.sql` and `rls_policies.sql` are exports from the Supabase project.
